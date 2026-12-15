@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>BeautyFix | Mobile Med Spa in Chicagoland: Botox, IV Therapy and More</title>
+<meta name="description" content="Mobile med spa in Chicagoland. Botox, IV therapy, vitamin shots and GLP-1 weight management, given at your home by a registered nurse with more than 15 years of experience." />
+<meta name="author" content="Badria Kachani, RN, BeautyFix" />
+<meta name="theme-color" content="#101B45" />
+<link rel="canonical" href="https://www.beautyfix.you/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://www.beautyfix.you/" />
+<meta property="og:title" content="BeautyFix: med spa treatments, brought to your home" />
+<meta property="og:description" content="Botox, IV therapy, vitamin shots and GLP-1 weight management, given at your home by a registered nurse. Serving Chicagoland." />
+<meta property="og:image" content="https://www.beautyfix.you/images/logo.png" />
+<meta property="og:locale" content="en_US" />
+<meta name="twitter:card" content="summary" />
+
+<link rel="icon" type="image/png" href="../images/favicon.png" />
+<link rel="apple-touch-icon" href="../images/favicon.png" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans:wght@400;500;600;700&family=Sofia+Sans+Condensed:wght@500;600;700&display=swap" rel="stylesheet" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalBusiness",
+  "name": "BeautyFix",
+  "alternateName": "BeautyFix Mobile Med Spa",
+  "description": "Mobile med spa in Chicagoland offering Botox, IV therapy, vitamin shots, glutathione and GLP-1 weight management, given at home by a registered nurse.",
+  "url": "https://www.beautyfix.you/",
+  "logo": "https://www.beautyfix.you/images/logo.png",
+  "telephone": "+1-312-925-2401",
+  "email": "badriakachani@gmail.com",
+  "priceRange": "$35 - $350",
+  "currenciesAccepted": "USD",
+  "paymentAccepted": "Credit Card, Debit Card, Digital Payment",
+  "areaServed": [
+    {"@type":"City","name":"Chicago"},
+    {"@type":"City","name":"Evanston"},
+    {"@type":"City","name":"Wilmette"},
+    {"@type":"City","name":"Lake Forest"},
+    {"@type":"City","name":"Buffalo Grove"},
+    {"@type":"City","name":"Lake Zurich"},
+    {"@type":"City","name":"Schaumburg"},
+    {"@type":"City","name":"Arlington Heights"},
+    {"@type":"City","name":"Barrington"},
+    {"@type":"City","name":"Oak Park"},
+    {"@type":"City","name":"Naperville"},
+    {"@type":"City","name":"Hinsdale"}
+  ],
+  "address": {"@type": "PostalAddress", "addressRegion": "IL", "addressCountry": "US"},
+  "founder": {"@type": "Person", "name": "Badria Kachani", "jobTitle": "Registered Nurse, Founder"},
+  "sameAs": ["https://instagram.com/BeautyFixToYou"],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "BeautyFix treatments",
+    "itemListElement": [
+      {"@type":"Offer","name":"Botox","price":"350","priceCurrency":"USD"},
+      {"@type":"Offer","name":"IV hydration","price":"99","priceCurrency":"USD"},
+      {"@type":"Offer","name":"Beauty and youth IV","price":"120","priceCurrency":"USD"},
+      {"@type":"Offer","name":"Detox and hangover IV","price":"160","priceCurrency":"USD"},
+      {"@type":"Offer","name":"Migraine IV","price":"160","priceCurrency":"USD"},
+      {"@type":"Offer","name":"Vitamin shot","price":"35","priceCurrency":"USD"},
+      {"@type":"Offer","name":"Glutathione shot","price":"59","priceCurrency":"USD"},
+      {"@type":"Offer","name":"GLP-1 (tirzepatide)","price":"175","priceCurrency":"USD"}
+    ]
+  }
+}
+</script>
+
+<style>
+  :root {
+    --ink: #101B45;
+    --cobalt: #2A3F9D;
+    --cobalt-deep: #1F2F7C;
+    --sky: #1AA3E8;
+    --porcelain: #F7F9FC;
+    --mist: #E6EDF7;
+    --shell: #FBF0E9;
+    --slate: #535E80;
+    --line: #D5DEEC;
+    --white: #FFFFFF;
+    --brand: linear-gradient(90deg, #2B3990 0%, #1C75BC 55%, #1AA3E8 100%);
+    --display: 'Sofia Sans Condensed', 'Arial Narrow', sans-serif;
+    --body: 'Sofia Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --wrap: 1120px;
+    --pad: clamp(20px, 5vw, 48px);
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+  body {
+    margin: 0;
+    font-family: var(--body);
+    font-size: 18px;
+    line-height: 1.6;
+    color: var(--ink);
+    background: var(--porcelain);
+    -webkit-font-smoothing: antialiased;
+  }
+  img { max-width: 100%; height: auto; display: block; }
+  a { color: var(--cobalt); }
+  h1, h2, h3, h4, p, ul, ol, figure { margin: 0; }
+  ul, ol { padding: 0; list-style: none; }
+  :focus-visible { outline: 3px solid var(--sky); outline-offset: 3px; border-radius: 4px; }
+
+  h1, h2 {
+    font-family: var(--display);
+    font-weight: 600;
+    line-height: 1.02;
+    letter-spacing: -0.005em;
+    text-wrap: balance;
+  }
+  h1 { font-size: clamp(3rem, 7.4vw, 5.6rem); }
+  h2 { font-size: clamp(2.2rem, 4.6vw, 3.4rem); }
+  h3 { font-family: var(--display); font-weight: 600; font-size: 1.6rem; line-height: 1.15; }
+  .lead { font-size: 1.15rem; color: var(--slate); max-width: 58ch; }
+
+  .wrap { max-width: var(--wrap); margin: 0 auto; padding-left: var(--pad); padding-right: var(--pad); }
+  .band { padding-top: clamp(64px, 9vw, 112px); padding-bottom: clamp(64px, 9vw, 112px); }
+  .band-head { margin-bottom: clamp(32px, 5vw, 56px); }
+  .band-head h2 + .lead { margin-top: 16px; }
+
+  .skip { position: absolute; left: -999px; top: 8px; background: var(--white); padding: 10px 16px; z-index: 100; }
+  .skip:focus { left: 8px; }
+
+  /* Buttons */
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-height: 52px; padding: 0 28px;
+    font-family: var(--body); font-weight: 600; font-size: 1.05rem;
+    text-decoration: none; border-radius: 999px; border: 2px solid var(--cobalt);
+    background: var(--cobalt); color: var(--white);
+    transition: background-color .15s ease, border-color .15s ease, color .15s ease;
+  }
+  .btn:hover { background: var(--cobalt-deep); border-color: var(--cobalt-deep); }
+  .btn.quiet { background: transparent; color: var(--cobalt); }
+  .btn.quiet:hover { background: var(--mist); border-color: var(--cobalt); }
+  .btn.on-dark { background: var(--white); border-color: var(--white); color: var(--ink); }
+  .btn.on-dark:hover { background: var(--mist); border-color: var(--mist); }
+  .btn.on-dark.quiet { background: transparent; color: var(--white); border-color: rgba(255,255,255,.55); }
+  .btn.on-dark.quiet:hover { background: rgba(255,255,255,.1); border-color: var(--white); }
+  .btn-row { display: flex; flex-wrap: wrap; gap: 12px; }
+
+  /* Header */
+  .site-head {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(247,249,252,.94);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid transparent;
+    transition: border-color .2s ease;
+  }
+  .site-head.scrolled { border-bottom-color: var(--line); }
+  .site-head .wrap { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 72px; }
+  .wordmark {
+    font-family: var(--display); font-weight: 700; font-size: 1.9rem; letter-spacing: .02em;
+    text-transform: uppercase; text-decoration: none; line-height: 1;
+    background: var(--brand); -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .site-nav { display: flex; gap: 28px; }
+  .site-nav a { color: var(--ink); text-decoration: none; font-weight: 500; font-size: 1rem; }
+  .site-nav a:hover { color: var(--cobalt); text-decoration: underline; text-underline-offset: 6px; }
+  .site-head .btn { min-height: 44px; padding: 0 22px; font-size: 1rem; }
+
+  /* Hero */
+  .hero { padding-top: clamp(40px, 6vw, 80px); padding-bottom: clamp(56px, 8vw, 104px); }
+  .hero .wrap { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: clamp(32px, 6vw, 88px); align-items: center; }
+  .hero h1 + .lead { margin-top: 24px; }
+  .hero .btn-row { margin-top: 36px; }
+  .hero-note { margin-top: 20px; font-size: .98rem; color: var(--slate); }
+
+  /* The doorway: the one decorative idea on the page. A house call starts at a door. */
+  .doorway { position: relative; max-width: 420px; margin-left: auto; width: 100%; }
+  .doorway::before {
+    content: ""; position: absolute; inset: 0; transform: translate(18px, 18px);
+    border-radius: 999px 999px 10px 10px; padding: 2px; background: var(--brand);
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor; mask-composite: exclude;
+  }
+  .doorway img {
+    position: relative; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 42% 30%;
+    border-radius: 999px 999px 10px 10px; background: var(--mist);
+  }
+  .nameplate {
+    position: relative; margin: -34px 0 0 -14px; display: inline-block;
+    background: var(--white); border: 1px solid var(--line); border-radius: 10px; padding: 12px 18px;
+    box-shadow: 0 10px 30px -18px rgba(16,27,69,.5);
+  }
+  .nameplate strong { display: block; font-size: 1.05rem; }
+  .nameplate span { font-size: .95rem; color: var(--slate); }
+
+  /* Facts strip */
+  .facts { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: var(--white); }
+  .facts ul { display: grid; grid-template-columns: repeat(4, 1fr); }
+  .facts li { padding: 22px 20px; font-weight: 600; text-align: center; border-left: 1px solid var(--line); }
+  .facts li:first-child { border-left: 0; }
+
+  /* How a visit works: a real sequence, so it is numbered */
+  .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; counter-reset: step; border-top: 2px solid var(--ink); }
+  .steps li { counter-increment: step; padding: 24px 24px 0 0; }
+  .steps li::before {
+    content: counter(step); display: block; font-family: var(--display); font-weight: 700;
+    font-size: 3rem; line-height: 1; margin-bottom: 14px;
+    background: var(--brand); -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .steps h3 { margin-bottom: 8px; }
+  .steps p { color: var(--slate); font-size: 1rem; }
+
+  /* Treatment menu: laid out as a price list, the way a menu reads */
+  .menu-band { background: var(--white); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .menu { display: grid; grid-template-columns: 1fr 1fr; column-gap: clamp(32px, 6vw, 88px); row-gap: 48px; }
+  .menu-group h3 { padding-bottom: 12px; border-bottom: 2px solid var(--ink); }
+  .menu-group li { display: grid; grid-template-columns: 1fr auto; column-gap: 24px; align-items: baseline; padding: 18px 0; border-bottom: 1px solid var(--line); }
+  .menu-group h4 { font-family: var(--body); font-size: 1.1rem; font-weight: 600; }
+  .menu-group p { grid-column: 1; color: var(--slate); font-size: 1rem; margin-top: 4px; max-width: 46ch; }
+  .price { font-family: var(--display); font-weight: 600; font-size: 1.5rem; color: var(--cobalt); white-space: nowrap; grid-column: 2; grid-row: 1; }
+  .menu-note { margin-top: 40px; color: var(--slate); font-size: 1rem; max-width: 70ch; }
+
+  /* Results */
+  .results-band { background: var(--mist); }
+  .results { display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(32px, 6vw, 72px); align-items: center; }
+  .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .pair figure { background: var(--white); border-radius: 12px; overflow: hidden; }
+  .pair img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+  .pair figcaption { padding: 10px 14px; font-weight: 600; font-size: .98rem; }
+  .fineprint { margin-top: 14px; font-size: .95rem; color: var(--slate); }
+
+  /* About */
+  .about-band { background: var(--shell); }
+  .about { display: grid; grid-template-columns: .75fr 1.25fr; gap: clamp(32px, 6vw, 88px); align-items: center; }
+  .about img { border-radius: 14px; aspect-ratio: 4 / 5; object-fit: cover; object-position: 42% 30%; width: 100%; }
+  .about p { margin-top: 18px; max-width: 60ch; }
+  .creds { margin-top: 28px; display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid rgba(16,27,69,.18); }
+  .creds li { padding: 12px 0; border-bottom: 1px solid rgba(16,27,69,.18); font-weight: 600; }
+
+  /* Areas */
+  .areas { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }
+  .areas h3 { padding-bottom: 10px; border-bottom: 2px solid var(--ink); margin-bottom: 10px; }
+  .areas li { padding: 5px 0; color: var(--slate); }
+  .areas-note { margin-top: 36px; }
+
+  /* Events */
+  .events-band { background: var(--ink); color: var(--white); }
+  .events { display: grid; grid-template-columns: 1.3fr .7fr; gap: 40px; align-items: center; }
+  .events .lead { color: #C6D0EA; margin-top: 16px; }
+  .events .btn-row { justify-content: flex-end; }
+
+  /* FAQ */
+  .faq { max-width: 800px; }
+  .faq details { border-bottom: 1px solid var(--line); }
+  .faq details:first-of-type { border-top: 2px solid var(--ink); }
+  .faq summary {
+    cursor: pointer; list-style: none; padding: 22px 44px 22px 0; position: relative;
+    font-weight: 600; font-size: 1.15rem;
+  }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after {
+    content: ""; position: absolute; right: 8px; top: 50%; width: 11px; height: 11px;
+    border-right: 2px solid var(--cobalt); border-bottom: 2px solid var(--cobalt);
+    transform: translateY(-70%) rotate(45deg); transition: transform .2s ease;
+  }
+  .faq details[open] summary::after { transform: translateY(-30%) rotate(225deg); }
+  .faq details p { padding: 0 0 24px; color: var(--slate); max-width: 66ch; }
+
+  /* Closing call to action */
+  .closing { text-align: center; background: var(--white); border-top: 1px solid var(--line); }
+  .closing .lead { margin: 16px auto 0; }
+  .closing .btn-row { justify-content: center; margin-top: 32px; }
+
+  /* Footer */
+  .site-foot { background: var(--porcelain); border-top: 1px solid var(--line); padding: 56px 0 96px; font-size: 1rem; }
+  .foot-grid { display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 40px; align-items: start; }
+  .foot-grid img { width: 170px; }
+  .site-foot h3 { font-family: var(--body); font-size: 1rem; font-weight: 700; margin-bottom: 10px; }
+  .site-foot li { padding: 4px 0; }
+  .site-foot a { text-decoration: none; }
+  .site-foot a:hover { text-decoration: underline; }
+  .legal { margin-top: 40px; padding-top: 24px; border-top: 1px solid var(--line); color: var(--slate); font-size: .92rem; max-width: 90ch; }
+  .legal p + p { margin-top: 8px; }
+
+  /* Mobile booking bar */
+  .book-bar { display: none; }
+
+  @media (max-width: 900px) {
+    body { font-size: 17px; }
+    .site-nav { display: none; }
+    .hero .wrap, .results, .about, .events { grid-template-columns: 1fr; }
+    .doorway { margin: 8px auto 0; max-width: 340px; }
+    .facts ul { grid-template-columns: 1fr 1fr; }
+    .facts li:nth-child(3) { border-left: 0; }
+    .facts li:nth-child(n+3) { border-top: 1px solid var(--line); }
+    .steps { grid-template-columns: 1fr 1fr; row-gap: 12px; }
+    .menu { grid-template-columns: 1fr; }
+    .about img { max-width: 340px; }
+    .areas { grid-template-columns: 1fr 1fr; }
+    .events .btn-row { justify-content: flex-start; }
+    .foot-grid { grid-template-columns: 1fr; }
+    .book-bar {
+      display: grid; grid-template-columns: 1.4fr 1fr; gap: 10px;
+      position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+      padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
+      background: rgba(255,255,255,.96); border-top: 1px solid var(--line);
+    }
+    .book-bar .btn { min-height: 48px; padding: 0 12px; }
+  }
+  @media (max-width: 520px) {
+    .site-head .btn { display: none; }
+    .steps { grid-template-columns: 1fr; }
+    .creds { grid-template-columns: 1fr; }
+    .btn-row .btn { width: 100%; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    * { transition: none !important; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head" id="siteHead">
+  <div class="wrap">
+    <a class="wordmark" href="#top" aria-label="BeautyFix home">Beauty Fix</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="#treatments">Treatments</a>
+      <a href="#nurse">Your nurse</a>
+      <a href="#areas">Areas</a>
+      <a href="#faq">Questions</a>
+    </nav>
+    <a class="btn" href="https://booking.hydreight.com/widget-business/yd92b">Book a visit</a>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <h1>Med spa treatments, brought to your home.</h1>
+      <p class="lead">Botox, IV therapy, vitamin shots and medically supervised weight management across Chicagoland, given by Badria Kachani, a registered nurse with more than 15 years of experience.</p>
+      <div class="btn-row">
+        <a class="btn" href="https://booking.hydreight.com/widget-business/yd92b">Book a visit</a>
+        <a class="btn quiet" href="tel:+13129252401">Call (312) 925-2401</a>
+      </div>
+      <p class="hero-note">Consultations are free. Evening and weekend visits available.</p>
+    </div>
+    <div class="doorway">
+      <img src="../images/badria-portrait.jpg" alt="Badria Kachani, registered nurse and founder of BeautyFix, in scrubs with a stethoscope" width="840" height="1100" />
+      <div class="nameplate">
+        <strong>Badria Kachani, RN</strong>
+        <span>Your nurse at every visit</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="facts" aria-label="At a glance">
+  <div class="wrap">
+    <ul>
+      <li>Registered nurse, 15+ years</li>
+      <li>Licensed and insured</li>
+      <li>Medical-grade products</li>
+      <li>Evenings and weekends</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band" id="how">
+  <div class="wrap">
+    <div class="band-head">
+      <h2>How a visit works</h2>
+    </div>
+    <ol class="steps">
+      <li>
+        <h3>Book online</h3>
+        <p>Choose a treatment and a time, and enter the address where you would like to be seen.</p>
+      </li>
+      <li>
+        <h3>Health review</h3>
+        <p>Before any treatment, your health history is reviewed to confirm it is right for you.</p>
+      </li>
+      <li>
+        <h3>Badria comes to you</h3>
+        <p>She brings everything needed. Most visits take 30 to 60 minutes.</p>
+      </li>
+      <li>
+        <h3>Aftercare</h3>
+        <p>You get clear instructions on what to expect, and you can reach her with questions.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="band menu-band" id="treatments">
+  <div class="wrap">
+    <div class="band-head">
+      <h2>Treatments and prices</h2>
+      <p class="lead">Every price is per visit and includes the consultation.</p>
+    </div>
+    <div class="menu">
+      <div class="menu-group">
+        <h3>Injectables</h3>
+        <ul>
+          <li>
+            <h4>Botox</h4>
+            <span class="price">$350</span>
+            <p>Softens forehead lines, frown lines and crow's feet. Results build over 7 to 14 days.</p>
+          </li>
+        </ul>
+      </div>
+      <div class="menu-group">
+        <h3>Weight management</h3>
+        <ul>
+          <li>
+            <h4>GLP-1 (tirzepatide)</h4>
+            <span class="price">$175 <small style="font-size:.6em;font-weight:500">per dose</small></span>
+            <p>A medically supervised program. A consultation confirms whether it is appropriate for you.</p>
+          </li>
+        </ul>
+      </div>
+      <div class="menu-group">
+        <h3>IV therapy</h3>
+        <ul>
+          <li>
+            <h4>IV hydration</h4>
+            <span class="price">from $99</span>
+            <p>Lactated Ringer's fluids for straightforward rehydration.</p>
+          </li>
+          <li>
+            <h4>Beauty and youth IV</h4>
+            <span class="price">$120</span>
+            <p>Fluids with antioxidants and biotin. 30 to 45 minutes.</p>
+          </li>
+          <li>
+            <h4>Detox and hangover IV</h4>
+            <span class="price">$160</span>
+            <p>Fluids with B-complex and anti-nausea medication. Same-day visits when available.</p>
+          </li>
+          <li>
+            <h4>Migraine IV</h4>
+            <span class="price">$160</span>
+            <p>Fluids with magnesium and anti-nausea medication, given in the quiet of your home.</p>
+          </li>
+        </ul>
+      </div>
+      <div class="menu-group">
+        <h3>Shots</h3>
+        <ul>
+          <li>
+            <h4>Vitamin shots</h4>
+            <span class="price">from $35</span>
+            <p>B12, B-complex, vitamin C or CoQ-10. About 10 minutes.</p>
+          </li>
+          <li>
+            <h4>Glutathione</h4>
+            <span class="price">$59</span>
+            <p>An antioxidant injection, often called the glow shot.</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <p class="menu-note">Treatments are given only after a health review and may not be suitable for everyone. Badria will tell you if something is not right for you.</p>
+  </div>
+</section>
+
+<section class="band results-band" id="results">
+  <div class="wrap results">
+    <div>
+      <h2>Botox results</h2>
+      <p class="lead" style="margin-top:16px">The aim is a rested look, not a frozen one. Dosing is planned around your face and what you want to change.</p>
+    </div>
+    <div>
+      <div class="pair">
+        <figure>
+          <img src="../images/results/01-botox-before.jpg" alt="Forehead with visible frown lines before Botox" width="1200" height="580" loading="lazy" />
+          <figcaption>Before</figcaption>
+        </figure>
+        <figure>
+          <img src="../images/results/01-botox-after.jpg" alt="The same forehead, smoother, after Botox" width="1200" height="543" loading="lazy" />
+          <figcaption>After</figcaption>
+        </figure>
+      </div>
+      <p class="fineprint">Client photos shared with permission. Individual results vary.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band about-band" id="nurse">
+  <div class="wrap about">
+    <img src="../images/badria-portrait.jpg" alt="Badria Kachani, RN" width="840" height="1100" loading="lazy" />
+    <div>
+      <h2>Badria Kachani, RN</h2>
+      <p>I have been a nurse for more than 15 years, most of them in home health, caring for people in their own homes. I started BeautyFix to bring that same way of working to aesthetic and wellness treatments.</p>
+      <p>Every visit gets the care, safety and precision you would expect in a clinic. The difference is that you skip the commute and the waiting room.</p>
+      <ul class="creds">
+        <li>Registered nurse</li>
+        <li>Home health specialist</li>
+        <li>Aesthetic injector</li>
+        <li>Licensed and insured</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="areas">
+  <div class="wrap">
+    <div class="band-head">
+      <h2>Where we visit</h2>
+      <p class="lead">Homes, offices and hotels across Chicago and the suburbs.</p>
+    </div>
+    <div class="areas">
+      <div>
+        <h3>Chicago</h3>
+        <ul>
+          <li>The Loop</li><li>Gold Coast</li><li>River North</li><li>Lincoln Park</li>
+          <li>Lakeview</li><li>Wicker Park</li><li>Bucktown</li><li>Logan Square</li>
+        </ul>
+      </div>
+      <div>
+        <h3>North Shore</h3>
+        <ul><li>Evanston</li><li>Wilmette</li><li>Lake Forest</li></ul>
+      </div>
+      <div>
+        <h3>Northwest suburbs</h3>
+        <ul><li>Arlington Heights</li><li>Buffalo Grove</li><li>Schaumburg</li><li>Lake Zurich</li><li>Barrington</li></ul>
+      </div>
+      <div>
+        <h3>West suburbs</h3>
+        <ul><li>Oak Park</li><li>Hinsdale</li><li>Naperville</li></ul>
+      </div>
+    </div>
+    <p class="areas-note">Not on the list? <a href="tel:+13129252401">Call (312) 925-2401</a> and we will tell you whether we can come to you.</p>
+  </div>
+</section>
+
+<section class="band events-band" id="events">
+  <div class="wrap events">
+    <div>
+      <h2>Booking for a group?</h2>
+      <p class="lead">Bridal parties, birthdays, girls' nights and workplace wellness days. Tell us the date and the number of guests, and we will plan the visit and the pricing with you.</p>
+    </div>
+    <div class="btn-row">
+      <a class="btn on-dark" href="tel:+13129252401">Call to plan an event</a>
+      <a class="btn on-dark quiet" href="mailto:badriakachani@gmail.com?subject=Group%20booking">Email us</a>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="faq">
+  <div class="wrap">
+    <div class="band-head">
+      <h2>Questions</h2>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>Is it safe to have Botox at home?</summary>
+        <p>Badria is a licensed registered nurse with more than 15 years of experience. A home visit follows the same medical protocols as a clinic and uses the same sterile, medical-grade products. Every treatment carries some risk, so she reviews your health history and explains what to expect before she starts.</p>
+      </details>
+      <details>
+        <summary>How long does a visit take?</summary>
+        <p>Most visits take 30 to 60 minutes. Vitamin shots take about 10 minutes. IV therapy and Botox usually take 30 to 45 minutes. Every visit includes time for a consultation.</p>
+      </details>
+      <details>
+        <summary>What areas do you serve?</summary>
+        <p>The whole Chicagoland area, city and suburbs. If you are unsure whether we can reach you, call and we will work it out.</p>
+      </details>
+      <details>
+        <summary>Do you take group or event bookings?</summary>
+        <p>Yes. We visit bridal parties, birthdays, girls' nights and workplace wellness events, and groups often qualify for group pricing. Call or email to plan your event.</p>
+      </details>
+      <details>
+        <summary>How do I pay?</summary>
+        <p>We accept all major credit cards, debit cards and digital payments. Payment is taken at the time of service.</p>
+      </details>
+      <details>
+        <summary>Who is GLP-1 therapy for?</summary>
+        <p>GLP-1 medicines can help with weight management by regulating appetite and blood sugar. They are not right for everyone. Your consultation covers your health history and goals to decide whether the program is appropriate for you.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="band closing">
+  <div class="wrap">
+    <h2>Book your visit</h2>
+    <p class="lead">Pick a treatment and a time online, or call and talk it through first.</p>
+    <div class="btn-row">
+      <a class="btn" href="https://booking.hydreight.com/widget-business/yd92b">Book a visit</a>
+      <a class="btn quiet" href="tel:+13129252401">Call (312) 925-2401</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <img src="../images/logo.png" alt="BeautyFix. Beauty finds you." width="640" height="410" loading="lazy" />
+      <div>
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="tel:+13129252401">(312) 925-2401</a></li>
+          <li><a href="mailto:badriakachani@gmail.com">badriakachani@gmail.com</a></li>
+          <li><a href="https://instagram.com/BeautyFixToYou" target="_blank" rel="noopener">Instagram: @BeautyFixToYou</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>On this page</h3>
+        <ul>
+          <li><a href="#treatments">Treatments and prices</a></li>
+          <li><a href="#nurse">Your nurse</a></li>
+          <li><a href="#areas">Where we visit</a></li>
+          <li><a href="#faq">Questions</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">
+      <p>Treatments are provided after a health review and may not be suitable for everyone. Individual results vary. Nothing on this site is medical advice.</p>
+      <p>&copy; 2026 BeautyFix. Mobile med spa serving Chicagoland, Illinois.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="book-bar">
+  <a class="btn" href="https://booking.hydreight.com/widget-business/yd92b">Book a visit</a>
+  <a class="btn quiet" href="tel:+13129252401">Call</a>
+</div>
+
+<script>
+  var head = document.getElementById('siteHead');
+  function onScroll() { head.classList.toggle('scrolled', window.scrollY > 8); }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+</script>
+</body>
+</html>
